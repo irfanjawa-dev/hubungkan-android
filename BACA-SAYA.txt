@@ -1,0 +1,33 @@
+HUBUNGKAN PERANGKAT ANDROID
+===========================
+Menampilkan layar HP atau tablet Android di komputer Windows lewat kabel USB,
+dan bisa diklik/diketik dari komputer. Memakai scrcpy (gratis, sumber terbuka).
+
+PASANG
+  1. Jalankan Setup-HubungkanAndroid.exe (atau Pasang.bat bila memakai ZIP).
+  2. Tombol "Hubungkan Perangkat Android" muncul di Desktop.
+
+SIAPKAN HP/TABLET (sekali saja)
+  1. Pengaturan > Tentang ponsel > ketuk "Nomor build" 7 kali.
+  2. Pengaturan > Opsi pengembang > aktifkan "Debugging USB".
+     (Xiaomi/Redmi/Poco: aktifkan juga "Debugging USB (Pengaturan keamanan)" dan
+      "Instal via USB" bila ada.)
+  3. Colok kabel USB (harus kabel data), pilih mode "Transfer file".
+  4. Setujui dialog "Izinkan debugging USB?" di layar perangkat.
+
+PAKAI
+  Klik tombol di Desktop. Muncul dialog daftar HP/tablet yang tersambung.
+  Centang satu atau beberapa lalu klik Hubungkan; tiap perangkat dibuka di jendelanya sendiri.
+  Tombol Segarkan memindai ulang setelah Anda mencolok kabel. Emulator dilewati.
+  Centang "Langsung hubungkan bila hanya ada satu perangkat" kalau tidak mau ditanya saat hanya satu.
+
+MASALAH UMUM
+  - Tidak ada perangkat terdeteksi: ganti kabel/port USB, cek dialog debugging.
+  - Layar hitam di aplikasi tertentu (m-banking, Netflix): perlindungan hak cipta/
+    keamanan dari aplikasi itu, tidak bisa dilewati.
+  - Jendela tidak muncul padahal terdeteksi: cabut-colok kabel lalu klik lagi.
+
+HAPUS
+  Jalankan Hapus.bat di folder %LOCALAPPDATA%\HubungkanAndroid.
+
+Lisensi scrcpy: Apache 2.0 (lihat app\LICENSE.txt).
